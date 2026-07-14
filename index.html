@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EASTC Students Organization Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Moving Caption / Announcement Bar -->
+    <div class="ticker-wrap">
+        <div class="ticker-text">
+            <span>📢 Current Government: EASTCSO Cabinet Tenure 2026/2027 — Serving Student Interests with Excellence and Integrity! 📢</span>
+        </div>
+    </div>
+
+   <!-- Header Grid Area -->
+    <header class="site-header">
+        <div class="header-brand">
+            <!-- Institutional Logos -->
+            <div class="logo-container">
+                <img src="images/eastc-logo.png" alt="EASTC Logo" class="brand-logo">
+                <img src="images/eastcso-logo.jpg" alt="EASTCSO Logo" class="brand-logo">
+            </div>
+            <div class="logo-text">
+                <h1>EASTCSO</h1>
+                <p>Eastern Africa Statistical Training Centre Students Organization</p>
+            </div>
+        </div>
+        
+        <!-- Hamburger Menu Button -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+
+        <nav class="nav-bar" id="nav-bar">
+            <a href="#about">About</a>
+            <a href="#announcements">Announcements</a>
+            <a href="#services">Services</a>
+            <a href="#leadership">Leadership</a>
+        </nav>
+    </header>
+
+    <!-- Main Grid Area (2fr / 1fr Layout) -->
+    <main class="main-container">
+        
+        <!-- Left Content Area (2fr) -->
+        <section class="content-area">
+            <article id="about" class="card hero-card">
+                <h2>Welcome to the EASTCSO Portal</h2>
+                <p>The EASTC Students Organization (EASTCSO) serves as the core pillar of student governance at the Eastern Africa Statistical Training Centre. We actively bridge communication between the student body and college administration, orchestrate structural academic support, and cultivate dynamic social, sporting, and cultural environments.</p>
+            </article>
+
+            <article id="announcements" class="card">
+                <div class="card-header-accent">
+                    <h2>Student Noticeboard & Operations</h2>
+                    <p class="subtitle">Create, view, update, and manage official campus announcements.</p>
+                </div>
+                
+                <!-- Create/Update Form -->
+                <form id="announcement-form" class="crud-form">
+                    <input type="hidden" id="announcement-id">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="announcement-title">Notice Title</label>
+                            <input type="text" id="announcement-title" required placeholder="e.g., Mid-Semester Examination Timetable">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="announcement-desc">Detailed Description</label>
+                        <textarea id="announcement-desc" rows="4" required placeholder="Enter formal announcement details here..."></textarea>
+                    </div>
+                    <div class="form-actions">
+                        <button type="submit" id="submit-btn">Publish Notice</button>
+                        <button type="button" id="cancel-btn" class="hidden">Cancel Edit</button>
+                    </div>
+                </form>
+
+                <!-- Read (Display List) -->
+                <h3>Active Announcements</h3>
+                <div id="announcements-list" class="announcements-list">
+                    <!-- Dynamic content injected via JS -->
+                </div>
+            </article>
+
+            <article id="services" class="card">
+                <h2>Student Services & Welfare</h2>
+                <div class="table-responsive">
+                    <table class="services-table">
+                        <thead>
+                            <tr>
+                                <th>Departmental Service</th>
+                                <th>Core Responsibilities</th>
+                                <th>Official Contact</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Sports & Culture</strong></td>
+                                <td>Coordinates internal leagues, inter-university competitions, and talent development showcases.</td>
+                                <td><a href="mailto:sports@eastc.ac.tz" class="table-link">sports@eastc.ac.tz</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Academic Welfare</strong></td>
+                                <td>Assists with academic timetables, exam room coordination, and administrative grading queries.</td>
+                                <td><a href="mailto:academic.welfare@eastc.ac.tz" class="table-link">academic.welfare@eastc.ac.tz</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </article>
+        </section>
+
+        <!-- Right Sidebar Area (1fr) -->
+        <aside class="sidebar-area">
+            <div id="leadership" class="card sidebar-card animate-border">
+                <h3>Executive Leadership</h3>
+                <!-- Full Organizational Structure Image Integrated Here -->
+                <div class="structure-container">
+                    <img src="images/organize.jpg" alt="EASTCSO Executive Organ Chart" class="structure-image">
+                </div>
+            </div>
+
+            <div class="card sidebar-card">
+                <h3>Upcoming Diary Events</h3>
+                <ul class="events-list">
+                    <li>
+                        <span class="event-date">July 15</span>
+                        <span class="event-name">Freshers Orientation Night</span>
+                    </li>
+                    <li>
+                        <span class="event-date">July 22</span>
+                        <span class="event-name">Annual Statistics Symposium 2026</span>
+                    </li>
+                </ul>
+            </div>
+        </aside>
+
+    </main>
+
+    <!-- Footer Grid Area -->
+    <footer class="site-footer">
+        <p>&copy; 2026 EASTC Students Organization. All Rights Reserved.</p>
+        <p class="footer-subtext">Designed for Web Design and Development Module Portfolio.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

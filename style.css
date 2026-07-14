@@ -1,0 +1,522 @@
+/* --- Modern UI/UX Global Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+html, body {
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden; /* Stops any hidden sideways scrollbars */
+}
+
+body {
+    background-color: #f8fafc; 
+    color: #1e293b; 
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* --- Moving Caption Marquee Banner --- */
+.ticker-wrap {
+    width: 100%;
+    background-color: #002d62; 
+    color: #ffffff;
+    overflow: hidden;
+    padding: 10px 0;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    box-shadow: inset 0 -2px 5px rgba(0,0,0,0.1);
+}
+
+.ticker-text {
+    display: inline-block;
+    white-space: nowrap;
+    padding-left: 100%;
+    animation: marquee 25s linear infinite;
+}
+
+@keyframes marquee {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-100%, 0, 0); }
+}
+
+/* --- Modernized Header & Branding Area --- */
+.site-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 15px 20px; 
+    display: flex;
+    flex-wrap: wrap; 
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.header-brand {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.brand-logo {
+    height: 45px; 
+    width: auto;
+    object-fit: contain;
+    border-radius: 4px;
+    border: 1px solid #e2e8f0;
+    padding: 2px;
+    background: #fff;
+}
+
+.logo-text h1 {
+    color: #0056b3;
+    font-size: 1.5rem; 
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.logo-text p {
+    color: #64748b;
+    font-size: 0.8rem; 
+    font-weight: 500;
+}
+
+.nav-bar {
+    display: flex;
+    gap: 15px; 
+    justify-content: center;
+}
+
+.nav-bar a {
+    color: #475569;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem; 
+    transition: color 0.2s ease;
+    padding: 5px 10px;
+    border-radius: 4px;
+}
+
+.nav-bar a:hover {
+    color: #0056b3;
+    background-color: #f1f5f9;
+}
+
+/* --- Clean Dashboard Grid Layout --- */
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr; /* Default single column for small setups */
+    gap: 20px; 
+    max-width: 100%;
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px; 
+    flex: 1;
+}
+
+/* --- Enhanced Cards UI --- */
+.card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 20px; 
+    margin-bottom: 15px; 
+    border-radius: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05), 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.hero-card {
+    background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
+    border-left: 6px solid #0056b3;
+}
+
+#hero-purpose {
+    transition: opacity 0.5s ease;
+}
+
+.card h2 {
+    color: #0f172a;
+    font-size: 1.3rem; 
+    margin-bottom: 10px; 
+    font-weight: 700;
+}
+
+.card-header-accent {
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 0.85rem; 
+    color: #64748b;
+}
+
+/* --- CRITICAL FIX: Image Resizing Container --- */
+.structure-container {
+    width: 100%;
+    overflow: hidden; /* Cuts off dynamic image calculations outside bounds */
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.structure-image {
+    max-width: 100%; /* Force image to strictly conform to container constraints */
+    height: auto;    /* Retain original design aspect ratio */
+    display: block;
+    border-radius: 8px;
+}
+
+/* --- Forms & Modern Input Styling --- */
+.crud-form {
+    background-color: #f8fafc;
+    padding: 15px; 
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 12px; 
+    width: 100%;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px; 
+    font-weight: 600;
+    font-size: 0.8rem; 
+    color: #475569;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 8px 12px; 
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-size: 0.9rem; 
+    color: #1e293b;
+}
+
+.form-group input:focus, .form-group textarea:focus {
+    outline: none;
+    border-color: #0056b3;
+    box-shadow: 0 0 0 3px rgba(0, 86, 179, 0.15);
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap; 
+}
+
+button {
+    background-color: #0056b3;
+    color: white;
+    border: none;
+    padding: 10px 15px; 
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 0.85rem; 
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #004085;
+}
+
+#cancel-btn {
+    background-color: #64748b;
+}
+
+.hidden {
+    display: none;
+}
+
+/* --- Dynamic Announcement Items Container --- */
+.announcement-item {
+    border: 1px solid #e2e8f0;
+    padding: 15px; 
+    margin-top: 12px; 
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.announcement-item h4 {
+    color: #0056b3;
+    font-size: 1rem; 
+    margin-bottom: 5px; 
+}
+
+.announcement-item p {
+    color: #334155;
+    font-size: 0.9rem; 
+}
+
+.btn-edit {
+    background-color: #e2e8f0;
+    color: #1e293b;
+    padding: 5px 10px; 
+    font-size: 0.75rem; 
+}
+
+.btn-delete {
+    background-color: #ef4444;
+    padding: 5px 10px; 
+    font-size: 0.75rem; 
+}
+
+/* --- Modern Tabular UI --- */
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.services-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px; 
+    font-size: 0.9rem; 
+}
+
+.services-table th, .services-table td {
+    padding: 10px 12px; 
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.services-table th {
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+.table-link {
+    color: #0056b3;
+    text-decoration: none;
+}
+
+/* --- Right Sidebar Styling Elements --- */
+.sidebar-card h3 {
+    font-size: 1rem; 
+    color: #0f172a;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 8px; 
+    margin-bottom: 12px; 
+}
+
+.animate-border {
+    border-top: 4px solid #0056b3;
+}
+
+.events-list {
+    list-style: none;
+}
+
+.events-list li {
+    display: flex;
+    flex-direction: column; 
+    gap: 5px; 
+    padding: 10px 0; 
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.event-date {
+    background-color: #e0f2fe;
+    color: #0369a1;
+    font-size: 0.7rem; 
+    font-weight: 700;
+    padding: 3px 6px; 
+    border-radius: 4px;
+    width: max-content;
+}
+
+.event-name {
+    font-size: 0.85rem; 
+    color: #334155;
+}
+
+/* --- Cleaner Footer --- */
+.site-footer {
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    text-align: center;
+    padding: 20px; 
+    color: #64748b;
+    font-size: 0.85rem; 
+}
+
+.footer-subtext {
+    font-size: 0.7rem; 
+    margin-top: 3px; 
+    color: #94a3b8;
+}
+
+/* --- Fluid Grid View Breakpoints (Desktop adjustments) --- */
+@media (min-width: 1024px) {
+    .main-container {
+        grid-template-columns: 1.2fr 1fr; /* Balanced proportion columns to contain large charts gracefully */
+        max-width: 1400px;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+    
+    .brand-logo { height: 55px; }
+    .logo-text h1 { font-size: 1.75rem; }
+    .logo-text p { font-size: 0.85rem; }
+    .nav-bar { gap: 25px; }
+    .card h2 { font-size: 1.4rem; margin-bottom: 15px; }
+    .card { padding: 30px; margin-bottom: 30px; }
+    .crud-form { padding: 20px; margin-bottom: 25px; }
+    .sidebar-card h3 { font-size: 1.15rem; padding-bottom: 10px; margin-bottom: 15px; }
+    .events-list li { flex-direction: row; gap: 15px; }
+    .event-date { font-size: 0.75rem; padding: 4px 8px; }
+    .event-name { font-size: 0.9rem; }
+}
+
+/* --- Desktop and Tablet view layout adjustments --- */
+@media (min-width: 1024px) {
+    .main-container {
+        grid-template-columns: 2fr 1fr;
+        max-width: 1400px;
+        padding: 40px 20px;
+        gap: 30px;
+    }
+    
+    .brand-logo { height: 55px; }
+    .logo-text h1 { font-size: 1.75rem; }
+    .logo-text p { font-size: 0.85rem; }
+    .nav-bar { gap: 25px; }
+    .card h2 { font-size: 1.4rem; margin-bottom: 15px; }
+    .card { padding: 30px; margin-bottom: 30px; }
+    .crud-form { padding: 20px; margin-bottom: 25px; }
+    .sidebar-card h3 { font-size: 1.15rem; padding-bottom: 10px; margin-bottom: 15px; }
+    .events-list li { flex-direction: row; gap: 15px; }
+    .event-date { font-size: 0.75rem; padding: 4px 8px; }
+    .event-name { font-size: 0.9rem; }
+}
+
+/* --- Global Body / HTML Reset to ensure the ticker stretches to the exact edges --- */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+/* Ensure the ticker is explicitly set to stretch full-width without any page-margin blocks */
+.ticker-wrap {
+    width: 100%;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* --- High Specificity Transparent Hamburger Button Styles --- */
+button#menu-toggle.menu-toggle {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    
+    /* Strict transparent overrides */
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    
+    cursor: pointer;
+    padding: 0 !important; /* Clears default button padding */
+    z-index: 101;
+}
+
+button#menu-toggle.menu-toggle .bar {
+    height: 3px;
+    width: 100%;
+    background-color: #002d62 !important; /* Dark blue color for the hamburger bars */
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+/* --- Mobile View & Small Left Card Navigation Styling --- */
+@media (max-width: 768px) {
+    /* Show the transparent hamburger icon */
+    button#menu-toggle.menu-toggle {
+        display: flex;
+    }
+
+    /* Transform navigation menu into a compact, small floating card on the left */
+    .nav-bar {
+        display: flex; 
+        flex-direction: column;
+        width: 180px;               /* Small compact width */
+        height: auto;               /* Takes up only the space of the links */
+        max-height: 280px;          /* Prevents it from stretching vertically */
+        position: fixed;            /* Keeps it locked in viewport */
+        top: 130px;                 /* Positioned neatly below the header */
+        left: -220px;               /* Hidden offscreen to the left */
+        background-color: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;        /* Rounded corners for a modern card look */
+        padding: 15px;              /* Spacing inside the card */
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+        gap: 5px;
+        z-index: 99;
+        transition: left 0.3s ease; /* Smooth slide-in transition */
+    }
+
+    /* Slide the small card into view when active */
+    .nav-bar.active {
+        left: 15px;                 /* Sits 15px away from the left edge of the screen */
+    }
+
+    .nav-bar a {
+        padding: 8px 12px;
+        width: 100%;
+        text-align: left;
+        border-bottom: none;        /* Clean card interior without lines */
+        font-size: 0.85rem;
+        border-radius: 6px;
+        color: #475569;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    /* Subtle hover/active color for the menu items inside card */
+    .nav-bar a:hover {
+        background-color: #f1f5f9;
+        color: #0056b3;
+    }
+
+    /* Hamburger icon transforms to 'X' mark when menu is open */
+    button#menu-toggle.menu-toggle.active .bar:nth-child(1) {
+        transform: translateY(9px) rotate(45deg);
+    }
+
+    button#menu-toggle.menu-toggle.active .bar:nth-child(2) {
+        opacity: 0;
+    }
+
+    button#menu-toggle.menu-toggle.active .bar:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+    }
+}
